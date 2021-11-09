@@ -22,4 +22,8 @@ The transitions to be used are:
 
 ### Transitions Sequence
 
-Fade-In (0,5s) -> Game Logo (1,5s) -> Fade-Out (0,5s) -> Fade-In (0,5s) -> Authors list (1,5s) -> Fade-Out (0,5s)
+Fade-In (0,5s) -> Game Logo (1,5s) -> Fade-Out (0,5s) -> Fade-In (0,5s) -> Authors list (1,5s) -> Fade-Out (0,5s
+
+### Sound/Intro Music
+
+The 1,5s Game Logo Sound is executed during the Game Logo sequence.
