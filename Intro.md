@@ -12,7 +12,7 @@ The content of the video are 2 pictures:
 
 ### Picture Timeslot
 
-Each picture shall be exposed for a total of 2,5 seconds, comprehensive of transition effects.
+Each picture shall be exposed for a total of 8 seconds, comprehensive of transition effects.
 
 ### Transitions
 
@@ -22,8 +22,12 @@ The transitions to be used are:
 
 ### Transitions Sequence
 
-Fade-In (0,5s) -> Game Logo (1,5s) -> Fade-Out (0,5s) -> Fade-In (0,5s) -> Authors list (1,5s) -> Fade-Out (0,5s)
+Fade-In (1s) -> Game Logo (2s) -> Fade-Out (1s) -> Fade-In (1s) -> Authors list (2s) -> Fade-Out (1s)
+
+See the Example below:
+
+![ouroboros](./.vid/Intro_Example2.gif)
 
 ### Sound/Intro Music
 
-The 1,5s Game Logo Sound is executed during the Game Logo sequence.
+The 2s Game Logo Sound is executed during the Game Logo sequence.
