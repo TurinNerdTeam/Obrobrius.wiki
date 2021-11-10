@@ -2,13 +2,13 @@
 
 The application starts with a 8 sec video that shows:
 * The game Logo;
-* The authors list.
+* The TNT Team Logo.
 
 ### Content
 
 The content of the video are 2 pictures:
 * Game Logo;
-* Authors list.
+* TNT Team Logo.
 
 ### Picture Timeslot
 
@@ -22,11 +22,11 @@ The transitions to be used are:
 
 ### Transitions Sequence
 
-Fade-In (1s) -> Game Logo (2s) -> Fade-Out (1s) -> Fade-In (1s) -> Authors list (2s) -> Fade-Out (1s)
+Fade-In (1s) -> Game Logo (2s) -> Fade-Out (1s) -> Fade-In (1s) -> TNT Team Logo (2s) -> Fade-Out (1s)
 
 See the Example below:
 
-![ouroboros](./.vid/Intro_Example2.gif)
+![ouroboros](./.vid/Intro_Example3.gif)
 
 ### Sound/Intro Music
 

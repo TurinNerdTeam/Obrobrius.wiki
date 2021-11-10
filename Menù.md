@@ -1,7 +1,3 @@
-## Scope
-
-The scope of this document is to expose the game menù requirements for Software Developers.
-
 ## Initialization
 
 The game menù is initializated in the following 2 cases:
@@ -10,14 +6,33 @@ The game menù is initializated in the following 2 cases:
 
 Regarding the last point, the user can quit the gameplay and go back to the main menù or exit the game.
 
+
 ### Screen Fade-In
 
-The menù is initializated with a 0,5s screen Fade-In effect.
+The menù is initializated with a 1s screen Fade-In effect.
+
 
 ### Background
 
-_Paragraph under construction_
+Below the 800x600 Menu Background:
+
+![background](./.img/Menu_Background.jpg)
+
 
 ### Music
 
-_Paragraph under construction_
+Background menu music shall be something related to Maze and Forest.
+
+
+## Menu Voices
+
+This Chapter contains all the menu voices, each paraghraph details the actions. Below the list:
+* New Game
+* Load Game
+* Options
+* Exit
+
+![background](./.img/Text_Menu_Boxes.png)
+
+### New Game
+
