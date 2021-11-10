@@ -1,6 +1,6 @@
 ## Video
 
-The application starts with a 5 sec video that shows:
+The application starts with a 8 sec video that shows:
 * The game Logo;
 * The authors list.
 
