@@ -18,6 +18,22 @@ Below the 800x600 Menu Background:
 
 ![background](./.img/Menu_Background.jpg)
 
+### String Frame
+
+The menu strings frame shall be positioned in the middle of the page. Below the framework dimentions:
+
+![background](./.img/Text_Menu_Boxes.png)
+
+### String Font and Sizes
+
+Below the Menu string details:
+* Font: Bauhaus 93;
+* Color: White;
+* Size: 48.
+
+See the example below:
+
+![background](./.img/Menu_Voices.jpg)
 
 ### Music
 
@@ -31,8 +47,4 @@ This Chapter contains all the menu voices, each paraghraph details the actions. 
 * Load Game
 * Options
 * Exit
-
-![background](./.img/Text_Menu_Boxes.png)
-
-### New Game
 
