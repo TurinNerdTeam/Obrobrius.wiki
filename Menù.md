@@ -33,7 +33,7 @@ Below the Menu string details:
 
 See the example below (pay attenction to the first menù voice is in hovering state):
 
-![background](./.img/Menu_Voices.jpg)
+![menuvoices](./.img/Menu_Voices.jpg)
 
 ### Hovering State
 
