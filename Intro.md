@@ -30,4 +30,4 @@ See the Example below:
 
 ### Sound/Intro Music
 
-The 2s Game Logo Sound is executed during the Game Logo sequence.
+Use file audio Obrobrius/source_audio/Obrobrius_Intro.wav as Intro for TNT logo.
